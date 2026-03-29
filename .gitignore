@@ -35,3 +35,4 @@ build/
 .pytest_cache/
 
 zernike.md
+CLAUDE.md

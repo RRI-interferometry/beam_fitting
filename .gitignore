@@ -1,0 +1,37 @@
+# Beam data files and folders (large)
+*.fits
+*.bmp
+hera_dipole_beams-003/
+hera-beams/
+hera-beams 2/
+hera-beams 3/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Pixi
+.pixi/
+
+# Environment
+.env
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# pytest
+.pytest_cache/
+
+zernike.md

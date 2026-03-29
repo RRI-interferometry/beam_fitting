@@ -1,0 +1,24 @@
+[workspace]
+name = "beam-fitting"
+channels = ["conda-forge"]
+platforms = ["osx-arm64"]
+
+[dependencies]
+python = ">=3.11,<3.14"
+numpy = "*"
+scipy = "*"
+astropy = "*"
+matplotlib = "*"
+pyuvdata = "*"
+h5py = "*"
+jupyter = "*"
+ipykernel = "*"
+pytest = "*"
+
+[pypi-dependencies]
+beam-fitting = { path = ".", editable = true }
+
+[tasks]
+test = "python -m pytest tests/ -v"
+compare = "python scripts/run_comparison.py"
+plot-beams = "python scripts/plot_beams.py"

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "beam-fitting"
+version = "0.1.0"
+description = "Comparing approaches to fitting HERA radio telescope beams with Zernike polynomials and Fourier-Bessel bases"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "scipy",
+    "astropy",
+    "matplotlib",
+    "pyuvdata",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/beam_fitting"]
